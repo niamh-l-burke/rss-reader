@@ -1,0 +1,8 @@
+# niamh-l-burke/rss-reader
+.direnv/
+.env.local
+*.log
+dist/
+*.swp
+.obsidian/workspace.json
+.DS_Store
